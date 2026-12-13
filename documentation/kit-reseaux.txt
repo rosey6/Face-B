@@ -1,0 +1,7 @@
+Face B : kit réseaux sociaux
+
+*_exemple.png : le visuel terminé, textes d'exemple (dates, « Vol. 2 » et « prix » à remplacer).
+*_fond-vide.png : à importer dans Canva, puis écrire ses textes (Shrikhand pour les titres, DM Sans pour le reste).
+
+Tailles : posts 1080 x 1350, stories 1080 x 1920, profil 1080 x 1080, couverture 1640 x 624.
+Toujours : un seul héros, marges égales, rien sur le disque, signature en bas.

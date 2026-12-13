@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Face B, café et disques à Abidjan</title>
+<meta name="description" content="Un café ivoirien et la musique ivoirienne d’hier, dans un salon d’écoute à Abidjan.">
+<link rel="icon" href="../assets/logos/site_favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="marque" href="#accueil" aria-label="Face B, accueil"><img src="../assets/logos/site_signe-nom_creme.svg" alt="" width="150"></a>
+  <button type="button" class="son" aria-pressed="false">
+    <span class="egaliseur" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span data-son>Poser l’aiguille</span>
+  </button>
+  <button type="button" class="burger" aria-expanded="false" aria-controls="menu"><span class="sillons" aria-hidden="true"></span><span class="mot">Menu</span></button>
+</header>
+
+<div class="voile" aria-hidden="true"></div>
+<nav class="dos" id="menu" aria-label="Menu principal">
+  <div class="dos-papier">
+    <p class="cote">Face A</p>
+    <ul>
+      <li><a href="#salon"><span aria-hidden="true">A1</span>Le salon</a></li>
+      <li><a href="#carte"><span aria-hidden="true">A2</span>La carte</a></li>
+      <li><a href="#cafes"><span aria-hidden="true">A3</span>Nos cafés</a></li>
+    </ul>
+    <p class="cote">Face B</p>
+    <ul>
+      <li><a href="#jeudi"><span aria-hidden="true">B1</span>Jeudi vinyle</a></li>
+      <li><a href="#venir"><span aria-hidden="true">B2</span>Passe nous voir</a></li>
+    </ul>
+    <p class="mention">Café &amp; disques, Abidjan</p>
+  </div>
+</nav>
+
+<main>
+  <section class="hero" id="accueil">
+    <div class="hero-colle">
+      <h1 class="cache">Face B, café et disques à Abidjan</h1>
+    <div class="affiche">
+      <picture>
+        <source media="(max-aspect-ratio: 1/1)" srcset="../assets/images/affiche-mobile.webp" width="1024" height="1536">
+        <img fetchpriority="high" src="../assets/images/affiche.webp" width="1536" height="1024" alt="Face B : affiche des années 1970 où un couple danse au bord de la lagune d’Abidjan, près d’un tourne-disque et de deux cafés">
+      </picture>
+      <span class="fumee large" style="left:31.90%;top:76.76%;animation-delay:-0.0s" aria-hidden="true"></span><span class="fumee large" style="left:37.30%;top:76.07%;animation-delay:-2.1s" aria-hidden="true"></span><span class="fumee large" style="left:31.90%;top:76.76%;animation-delay:-4.2s" aria-hidden="true"></span><span class="fumee large" style="left:37.30%;top:76.07%;animation-delay:-6.3s" aria-hidden="true"></span><span class="fumee haut" style="left:49.61%;top:86.46%;animation-delay:-0.0s" aria-hidden="true"></span><span class="fumee haut" style="left:55.57%;top:86.07%;animation-delay:-2.1s" aria-hidden="true"></span><span class="fumee haut" style="left:49.61%;top:86.46%;animation-delay:-4.2s" aria-hidden="true"></span><span class="fumee haut" style="left:55.57%;top:86.07%;animation-delay:-6.3s" aria-hidden="true"></span>
+    </div>
+    </div>
+  </section>
+
+  <section class="salon" id="salon">
+    <figure class="plein" data-ouvre><picture><source media="(max-aspect-ratio: 1/1)" srcset="../assets/images/salon-mobile.webp"><img loading="lazy" decoding="async" src="../assets/images/salon.webp" alt="Deux clients en tenues des années 1970 partagent un café dans un salon aux murs verts rempli de disques"></picture></figure>
+    <h2 class="sur-image" data-monte>Ici, le temps<br>tourne en 33.</h2>
+  </section>
+
+  <section class="carte" id="carte">
+    <div class="epingle">
+      <div class="ambiance" aria-hidden="true"></div>
+      <div class="grand-disque" aria-hidden="true">
+        <div class="retourne">
+          <div class="face recto"><div class="tourne"><img loading="lazy" decoding="async" src="../assets/images/disque.webp" alt=""><span class="etiquette a"><b>Face A</b><small>Abidjan</small></span></div></div>
+          <div class="face verso"><div class="tourne"><img loading="lazy" decoding="async" src="../assets/images/disque.webp" alt=""><span class="etiquette b"><b>Face B</b><small>Abidjan</small></span></div></div>
+          <div class="reflet"></div>
+        </div>
+      </div>
+      <div class="boissons" aria-hidden="true">
+        <img loading="lazy" decoding="async" src="../assets/images/d1.webp" alt=""><img loading="lazy" decoding="async" src="../assets/images/d2.webp" alt=""><img loading="lazy" decoding="async" src="../assets/images/d3.webp" alt="">
+        <img loading="lazy" decoding="async" src="../assets/images/d4.webp" alt=""><img loading="lazy" decoding="async" src="../assets/images/d5.webp" alt=""><img loading="lazy" decoding="async" src="../assets/images/d6.webp" alt="">
+      </div>
+      <div class="panneau">
+        <h2>La carte</h2>
+        <div class="choix" role="group" aria-label="Choisir une face">
+          <button type="button" data-face="0" aria-pressed="true">Face A</button>
+          <button type="button" data-face="3" aria-pressed="false">Face B</button>
+        </div>
+        <ol class="morceaux">
+          <li><h3>Le 45 tours</h3><p>Café court, serré, qui réveille.</p></li>
+          <li><h3>Le 33 tours</h3><p>Grand café, pour rester longtemps.</p></li>
+          <li><h3>Le duo</h3><p>Café au lait, doux et rond.</p></li>
+          <li><h3>Le gingembre glacé</h3><p>Café froid, qui pique un peu.</p></li>
+          <li><h3>Le coco</h3><p>Café au lait de coco.</p></li>
+          <li><h3>Le disque du jour</h3><p>Une boisson choisie avec le disque.</p></li>
+        </ol>
+        <div class="plages" role="group" aria-label="Choisir une boisson">
+          <span class="tete" aria-hidden="true"></span>
+          <button type="button" data-piste="0" aria-label="Le 45 tours" data-n="A1"></button><button type="button" data-piste="1" aria-label="Le 33 tours" data-n="A2"></button><button type="button" data-piste="2" aria-label="Le duo" data-n="A3"></button><button type="button" data-piste="3" aria-label="Le gingembre glacé" data-n="B1"></button><button type="button" data-piste="4" aria-label="Le coco" data-n="B2"></button><button type="button" data-piste="5" aria-label="Le disque du jour" data-n="B3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ecoute">
+    <div class="colle">
+      <div class="rond" data-rond><picture><source media="(max-aspect-ratio: 1/1)" srcset="../assets/images/aiguille-mobile.webp"><img loading="lazy" decoding="async" src="../assets/images/aiguille.webp" alt="Une main pose l’aiguille sur un disque, à côté d’une tasse fumante"></picture></div>
+      <h2 data-monte>On écoute<br>jusqu’au bout.</h2>
+    </div>
+  </section>
+
+  <section class="volumes" id="cafes">
+    <div class="volumes-tete">
+      <h2 data-monte>Trois cafés, trois pochettes</h2>
+      <p>Chaque nouveau café sort comme un disque. Touche une pochette pour sortir le vinyle.</p>
+    </div>
+    <div class="bac">
+      <article class="pochette" tabindex="0"><div class="objet"><div class="vinyle" style="--etiquette:#E0561F"></div><img loading="lazy" decoding="async" src="../assets/images/pochette-1.webp" alt="Pochette : une femme au foulard boit un café devant un soleil"></div><h3>Vol. 1, Lever du jour</h3></article>
+      <article class="pochette" tabindex="0"><div class="objet"><div class="vinyle" style="--etiquette:#F4B72A"></div><img loading="lazy" decoding="async" src="../assets/images/pochette-2.webp" alt="Pochette : un homme à lunettes rondes écoute les yeux fermés"></div><h3>Vol. 2, Les yeux fermés</h3></article>
+      <article class="pochette" tabindex="0"><div class="objet"><div class="vinyle" style="--etiquette:#0F6B5C"></div><img loading="lazy" decoding="async" src="../assets/images/pochette-3.webp" alt="Pochette : une branche de caféier devant un disque levant"></div><h3>Vol. 3, La récolte</h3></article>
+    </div>
+  </section>
+
+  <section class="nuit" id="jeudi">
+    <figure class="plein" data-ouvre><picture><source media="(max-aspect-ratio: 1/1)" srcset="../assets/images/nuit-mobile.webp"><img loading="lazy" decoding="async" src="../assets/images/nuit.webp" alt="Le salon de nuit vu de la rue, des silhouettes dansent derrière la vitre"></picture></figure>
+    <div class="nuit-texte">
+      <h2 data-monte>Jeudi vinyle</h2>
+      <p>À 18 h, on pousse les tables. Un disque entier, sans sauter de piste.</p>
+    </div>
+  </section>
+
+  <section class="venir" id="venir">
+    <h2 data-monte>Passe nous voir</h2>
+    <p>Abidjan. L’adresse et les horaires arrivent bientôt.</p>
+    <div class="poste" data-platine aria-hidden="true"></div>
+    <div class="service" aria-hidden="true">
+      <img loading="lazy" decoding="async" src="../assets/images/tasse.webp" alt="" loading="lazy">
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img loading="lazy" src="../assets/logos/site_logo.svg" alt="Face B, café et disques à Abidjan" width="180" height="180">
+</footer>
+
+<template id="platine">
+  <img loading="lazy" decoding="async" class="socle" src="../assets/images/platine.webp" alt="">
+  <div class="galette"><div class="tourne"><img loading="lazy" decoding="async" src="../assets/images/disque.webp" alt=""><span class="etiquette a"><b>Face B</b><small>Abidjan</small></span></div><div class="reflet"></div></div>
+  <img loading="lazy" decoding="async" class="bras" src="../assets/images/bras.webp" alt="">
+</template>
+
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script defer src="../js/audio.js"></script>
+<script defer src="../js/app.js"></script>
+</body>
+</html>

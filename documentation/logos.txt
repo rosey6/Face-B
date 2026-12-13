@@ -1,0 +1,9 @@
+Face B : fichiers du logo
+
+SVG : imprimeur, enseigne, découpe (vectoriel, lettres déjà converties en formes).
+PNG : réseaux sociaux, documents (fond transparent, 2000 px de large).
+
+medaillon = logo complet ; signe-nom = formats en longueur ; nom = nom seul ; signe = petits formats.
+couleur / noir : sur fond clair. creme : sur fond sombre ou photo.
+
+Avant une découpe (vinyle, métal) : l'anse de la tasse est un trait épais, à convertir en forme.
